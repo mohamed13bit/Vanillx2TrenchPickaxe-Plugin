@@ -1,0 +1,23 @@
+name: Vanillx2TrenchPickaxe
+version: 1.0
+main: it.vanillx2.trench.Vanillx2TrenchPickaxe
+api-version: '1.21'
+author: Vanillx2
+description: Trench Pickaxe che scava aree da 3x3 fino a 7x7.
+
+commands:
+  vtp:
+    description: Comando principale del Trench Pickaxe
+    usage: /vtp <give|menu|help|reload>
+    aliases: [trench]
+
+permissions:
+  vanillx2trench.use:
+    description: Permette di usare il Trench Pickaxe e il menu
+    default: true
+  vanillx2trench.give:
+    description: Permette di dare il Trench Pickaxe
+    default: op
+  vanillx2trench.reload:
+    description: Permette di ricaricare la config
+    default: op
