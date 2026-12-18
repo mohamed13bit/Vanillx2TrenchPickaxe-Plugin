@@ -1,0 +1,29 @@
+# Vanillx2TrenchPickaxe
+
+# Dimensione iniziale del piccone appena dato (3-7)
+default-size: 3
+
+# Se true, tenendo premuto SHIFT si scava solo 1 blocco
+sneak-to-disable: true
+
+# Se true, ogni blocco extra consuma durabilità (rispetta Unbreaking)
+consume-durability: true
+
+# Se true, scava solo i blocchi che si rompono con un piccone (pietra, minerali...)
+# Se false scava qualsiasi blocco (anche terra e sabbia)
+only-pickaxe-blocks: false
+
+# Piccone indistruttibile
+unbreakable: false
+
+# Blocchi che il trench non scava mai (oltre a quelli infrangibili)
+blacklist:
+  - SPAWNER
+  - REINFORCED_DEEPSLATE
+  - END_PORTAL_FRAME
+
+# Incantesimi del piccone quando viene dato con /vtp give
+enchantments:
+  efficiency: 5
+  unbreaking: 3
+  mending: 1
